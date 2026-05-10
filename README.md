@@ -303,11 +303,3 @@ This project uses:
 - FFmpeg (LGPL licensed)
 
 These tools are subject to their respective licenses.
-
----
-
-# 👨‍💻 Author
-
-**Hemang Gour**
-
-GitHub: [https://github.com/Hemanggour](https://github.com/Hemanggour)
